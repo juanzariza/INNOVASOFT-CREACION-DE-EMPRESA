@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>INNOVASOFT - Soluciones</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="IMG/Logo_INNOVASOFT_3D_Monograma_Robot-removebg-preview.png" type="image/png">
+</head>
+<body>
+    <canvas id="particles-js"></canvas>
+    <div class="page-wrapper">
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#inicio" class="logo">
+                <img src="IMG/Logo_INNOVASOFT_3D_Monograma_Robot-removebg-preview.png" alt="INNOVASOFT Logo" class="navbar-logo">
+                <span>INNOVASOFT</span>
+            </a>S
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#innovacion">Innovación</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#valor">Propuesta</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2>INNOVASOFT SOLUTIONS</h2>
+            
+            <p>Transformamos empresas con ecosistemas tecnológicos inteligentes y verdaderamente integrados.</p>
+            <img src="IMG/Logo_INNOVASOFT_3D_Monograma_Robot-removebg-preview.png" alt="INNOVASOFT Logo - Robot 3D" class="hero-logo">
+            <a href="#contacto" class="cta-button">Descubre cómo</a>
+        </div>
+    </section>
+
+    <div class="innovation-highlight">
+        <div class="innovation-content">
+            <h2 class="section-title" style="color: white;">Nuestra Diferenciación Real</h2>
+            <p style="text-align: center; font-size: 1.2rem; margin-bottom: 2rem;">No somos otro proveedor más. Somos el único que integra verdadera innovación tecnológica</p>
+            
+            <div class="carousel-wrapper">
+                <div class="carousel-track">
+                    <div class="innovation-card">
+                        <div class="innovation-card-image" style="background-image: url('IMG/ia-conversacional.jpg');"></div>
+                        <h3>🤖 IA Conversacional Avanzada</h3>
+                        <p>Modelos de lenguaje propios entrenados por sector, no chatbots genéricos. Comprensión contextual real del negocio de cada cliente.</p>
+                    </div>
+                    <div class="innovation-card">
+                       <div class="innovation-card-image" style="background-image: url('IMG/Arquitectura-Unificada.jpg');"></div>
+                        <h3>🔗 Arquitectura Unificada</h3>
+                        <p>Ecosistema modular con API única que conecta TODOS los sistemas sin integraciones punto a punto. Escalabilidad sin complejidad.</p>
+                    </div>
+                    <div class="innovation-card">
+                        <div class="innovation-card-image" style="background-image: url('IMG/Analítica-Predictiva.jpg');"></div>
+                        <h3>📊 Analítica Predictiva</h3>
+                        <p>IA que no solo reporta, sino que predice: demanda, inventario óptimo, riesgos operacionales. Decisiones proactivas, no reactivas.</p>
+                    </div>
+                    <div class="innovation-card">
+                        <div class="innovation-card-image" style="background-image: url('IMG/Implementación-Ágil.jpg');"></div>
+                        <h3>⚡ Implementación Ágil</h3>
+                        <p>Metodología propia: resultados en 30 días vs 6 meses del mercado. Despliegue modular sin interrumpir operaciones.</p>
+                    </div>
+                    <div class="innovation-card">
+                        <div class="innovation-card-image" style="background-image: url('IMG/Ciberseguridad-Integral.jpg');"></div>
+                        <h3>🔒 Ciberseguridad Integral</h3>
+                        <p>Protección avanzada de datos y sistemas con soluciones de última generación. Blindamos tu negocio contra amenazas digitales.</p>
+                    </div>
+                    <div class="innovation-card">
+                        <div class="innovation-card-image" style="background-image: url('IMG/Cloud-Computing.jpg');"></div>
+                        <h3>☁️ Cloud Computing Estratégico</h3>
+                        <p>Migración y gestión optimizada de tu infraestructura en la nube. Escalabilidad, eficiencia y reducción de costos operativos.</p>
+                    </div>
+                    <div class="innovation-card">
+                        <div class="innovation-card-image" style="background-image: url('IMG/Desarrollo-Medida.jpg');"></div>
+                        <h3>🛠️ Desarrollo a Medida</h3>
+                        <p>Creamos software y aplicaciones personalizadas que se ajustan perfectamente a tus procesos y necesidades únicas de negocio.</p>
+                    </div>
+                </div>
+                <button class="carousel-button prev">❮</button>
+                <button class="carousel-button next">❯</button>
+                <div class="carousel-dots"></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Nueva Sección: Sobre Nosotros -->
+    <section id="nosotros" class="section about-us-section">
+        <h2 class="section-title">Sobre INNOVASOFT</h2>
+        <div class="about-us-content">
+            <p class="about-us-intro">
+                En INNOVASOFT, no solo construimos software; creamos el futuro de tu negocio. Nacimos de la visión de transformar el panorama empresarial a través de la inteligencia artificial y la automatización, ofreciendo soluciones que no solo resuelven problemas, sino que abren nuevas avenidas de crecimiento y eficiencia.
+            </p>
+            <div class="mission-vision-grid">
+                <div class="mission-vision-card">
+                    <h3>Nuestra Misión</h3>
+                    <p>Empoderar a las empresas con tecnología de vanguardia, integrando IA y automatización para optimizar operaciones, impulsar la innovación y asegurar una ventaja competitiva sostenible en la era digital.</p>
+                </div>
+                <div class="mission-vision-card">
+                    <h3>Nuestra Visión</h3>
+                    <p>Ser el socio tecnológico líder, reconocido por nuestra capacidad de crear ecosistemas inteligentes que se adaptan y evolucionan con las necesidades de cada cliente, redefiniendo los estándares de eficiencia y éxito empresarial.</p>
+                </div>
+            </div>
+            <h3 class="team-title">Nuestro Equipo</h3>
+            <div class="carousel-wrapper team-carousel">
+                <div class="carousel-track team-grid">
+                    <div class="team-member-card">
+                        <img src="IMG/JUAAAN.jpg" alt="Juan Zambrano" class="team-member-avatar">
+                        <h4>JUAN ZAMBRANO</h4>
+                        <p>CEO & Fundador</p>
+                        <p class="team-member-bio">Visionario y estratega, liderando la innovación y el crecimiento de la compañía.</p>
+                    </div>
+                    <div class="team-member-card">
+                        <<img src="IMG/JOSE.jpg" alt="Juan Zambrano" class="team-member-avatar">
+                        <h4>DAVID ESPITIA</h4>
+                        <p>CTO</p>
+                        <p class="team-member-bio">Experto en arquitectura de software y líder del desarrollo tecnológico de nuestras soluciones.</p>
+                    </div>
+                    <div class="team-member-card">
+                         <<img src="IMG/JP.jpg" alt="Juan Zambrano" class="team-member-avatar">
+                        <h4>DUVÁN RODRÍGUEZ</h4>
+                        <p>Director de Operaciones</p>
+                        <p class="team-member-bio">Responsable de la eficiencia operativa y la implementación ágil de nuestros proyectos.</p>
+                    </div>
+                    <div class="team-member-card">
+                         <<img src="IMG/JUAN.jpg" alt="Juan Zambrano" class="team-member-avatar">
+                        <h4>JOSÉ</h4>
+                        <p>Líder de IA</p>
+                        <p class="team-member-bio">Especialista en inteligencia artificial, enfocado en desarrollar modelos predictivos y conversacionales.</p>
+                    </div>
+                </div>
+                <button class="carousel-button prev">❮</button>
+                <button class="carousel-button next">❯</button>
+                <div class="carousel-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nueva Sección: Testimonios -->
+    <section id="testimonios" class="section testimonials-section">
+        <h2 class="section-title">Lo que Dicen Nuestros Clientes</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <p class="testimonial-quote">"INNOVASOFT transformó nuestra gestión de clientes. La IA conversacional es increíblemente precisa y ha liberado a nuestro equipo para tareas más estratégicas."</p>
+                <p class="testimonial-author"><strong>Ana López</strong>, Gerente de Ventas en TechSolutions</p>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-quote">"La implementación fue sorprendentemente rápida y sin interrupciones. En menos de un mes, vimos una mejora drástica en nuestra eficiencia operativa."</p>
+                <p class="testimonial-author"><strong>Roberto Gómez</strong>, CEO de Logística Avanzada</p>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-quote">"Su plataforma unificada es un cambio de juego. Por fin tenemos una visión 360 de nuestro negocio sin la complejidad de múltiples sistemas."</p>
+                <p class="testimonial-author"><strong>Elena Torres</strong>, Directora de Innovación en Finanzas Pro</p>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-quote">"El soporte 24/7 es invaluable. Siempre están ahí para resolver cualquier duda y nos sentimos realmente acompañados en nuestra transformación digital."</p>
+                <p class="testimonial-author"><strong>Miguel Ángel Ruiz</strong>, CTO de Manufacturas Modernas</p>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-quote">"La IA de INNOVASOFT nos ha permitido analizar grandes volúmenes de datos de mercado en tiempo récord, dándonos una ventaja competitiva que antes no teníamos."</p>
+                <p class="testimonial-author"><strong>Sofía Vargas</strong>, Directora de Marketing en Global Trends</p>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-quote">"Su plataforma unificada ha simplificado drásticamente nuestras operaciones internas. Ahora todo el equipo trabaja con la misma información, en tiempo real."</p>
+                <p class="testimonial-author"><strong>Pedro Jiménez</strong>, Gerente de Operaciones en Soluciones Integrales</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="section">
+        <h2 class="section-title">Ecosistema Integral de Soluciones</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-bullseye"></i></div>
+                <h3>Plataforma Central</h3>
+                <p>Panel unificado que centraliza datos de toda tu operación en tiempo real. Visibilidad total, decisiones informadas.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-arrows-rotate"></i></div>
+                <h3>Automatización Inteligente</h3>
+                <p>IA que aprende de tus procesos y los optimiza continuamente. Reducción de tareas manuales hasta 80%.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-comments"></i></div>
+                <h3>Asistentes Virtuales</h3>
+                <p>Chatbots y voicebots con comprensión contextual profunda, entrenados específicamente para tu industria.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-globe"></i></div>
+                <h3>Desarrollo Web Avanzado</h3>
+                <p>Sitios y aplicaciones de alta conversión con experiencias interactivas que enganchan a tus clientes.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                <h3>Apps Personalizadas</h3>
+                <p>Soluciones móviles nativas que extienden tu alcance y mejoran la experiencia del cliente.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3>Soporte Especializado</h3>
+                <p>Equipo técnico dedicado con conocimiento profundo de tu negocio. Disponibilidad 24/7.</p>
+            </div>
+            
+        </div>
+    </section>
+
+    <section id="valor" class="section value-section">
+        <h2 class="section-title">Propuesta de Valor Comprobada</h2>
+        <div class="value-grid">
+            <div class="value-item">
+                <h3>Resolvemos Frustraciones</h3>
+                <ul class="value-list">
+                    <li class="value-list-item"><i class="fa-solid fa-check-circle"></i> Eliminamos la desorganización con datos centralizados</li>
+                    <li class="value-list-item"><i class="fa-solid fa-check-circle"></i> Reducimos errores humanos hasta 95%</li>
+                    <li class="value-list-item"><i class="fa-solid fa-check-circle"></i> Liberamos a tu equipo de tareas repetitivas</li>
+                    <li class="value-list-item"><i class="fa-solid fa-check-circle"></i> Un solo proveedor, una sola plataforma</li>
+                </ul>
+            </div>
+            <div class="value-item">
+                <h3>Creamos Alegrías</h3>
+                <ul class="value-list">
+                    <li class="value-list-item"><i class="fa-solid fa-check-circle"></i> Mayor productividad y eficiencia operativa</li>
+                    <li class="value-list-item"><i class="fa-solid fa-check-circle"></i> Ventaja competitiva tecnológica real</li>
+                    <li class="value-list-item"><i class="fa-solid fa-check-circle"></i> Clientes más satisfechos y fidelizados</li>
+                    <li class="value-list-item"><i class="fa-solid fa-check-circle"></i> Crecimiento escalable sin costos prohibitivos</li>
+                </ul>
+            </div>
+            <div class="value-item">
+                <h3>Mercado Validado</h3>
+                <p><strong>Segmentación rigurosa con datos reales:</strong> Hemos analizado exhaustivamente PyMEs y empresas medianas que buscan digitalización. Nuestra metodología cuantitativa identifica el momento exacto de necesidad tecnológica.</p>
+            </div>
+            <div class="value-item">
+                <h3>Desarrollo Profesional</h3>
+                <p><strong>Enfoque técnico competente:</strong> Cada solución se diseña con arquitectura escalable, seguridad de nivel empresarial y cumplimiento regulatorio completo (GDPR, LOPD, ISO 27001).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="competitive-section">
+        <div class="competitive-content">
+            <h2 class="section-title" style="color: white;">Por Qué Somos Diferentes</h2>
+            <div class="competitive-grid">
+                <div class="competitive-item">
+                    <div class="competitive-number">30</div>
+                    <p>Días para implementación completa vs 6 meses del mercado</p>
+                </div>
+                <div class="competitive-item">
+                    <div class="competitive-number">80%</div>
+                    <p>Reducción en tareas manuales con nuestra automatización</p>
+                </div>
+                <div class="competitive-item">
+                    <div class="competitive-number">1</div>
+                    <p>Único proveedor con verdadera integración omnicanal</p>
+                </div>
+                <div class="competitive-item">
+                    <div class="competitive-number">24/7</div>
+                    <p>Soporte técnico especializado siempre disponible</p>
+                </div>
+            </div>
+            <div style="margin-top: 3rem; text-align: center;">
+                <h3 style="font-size: 1.8rem; margin-bottom: 1rem;">Vs. Competencia Tradicional</h3>
+                <p style="font-size: 1.1rem; opacity: 0.9;">SAP, Oracle, Microsoft ofrecen productos. Nosotros ofrecemos ecosistemas adaptados a tu realidad, con IA sectorial específica y metodología de implementación ágil que garantiza ROI en 90 días.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="cta-section">
+        <h2>¿Listo para Transformar tu Empresa?</h2>
+        <p>Agenda una demostración personalizada y descubre cómo podemos impulsar tu competitividad</p>
+        <div class="contact-form-container">
+            <form action="https://formspree.io/f/your_form_id" method="POST" class="contact-form">
+                <input type="text" name="name" placeholder="Tu Nombre" required>
+                <input type="email" name="email" placeholder="Tu Correo Electrónico" required>
+                <input type="text" name="subject" placeholder="Asunto">
+                <textarea name="message" placeholder="Tu Mensaje" rows="5" required></textarea>
+                <button type="submit" class="cta-button">Enviar Mensaje</button>
+            </form>
+            <p class="form-note">También puedes contactarnos directamente en: <a href="mailto:contacto@innovasoft.com" style="color: white; text-decoration: underline;">contacto@innovasoft.com</a></p>
+        </div>
+    </section>
+
+
+
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>INNOVASOFT</h4>
+                <p>Transformamos empresas con ecosistemas tecnológicos inteligentes y verdaderamente integrados.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Navegación</h4>
+                <a href="#inicio">Inicio</a>
+                <a href="#nosotros">Sobre Nosotros</a>
+                <a href="#testimonios">Testimonios</a>
+                <a href="#innovacion">Innovación</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#valor">Propuesta</a>
+            </div>
+            <div class="footer-column">
+                <h4>Contacto</h4>
+                <p>Bogotá, Colombia</p>
+                <a href="mailto:contacto@innovasoft.com">contacto@innovasoft.com</a>
+            </div>
+            <div class="footer-column">
+                <h4>Síguenos</h4>
+                <div class="social-links">
+                    <a href="#" title="LinkedIn" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="24" height="24" fill="currentColor"><!--!Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d="M416 32H32C14.3 32 0 46.3 0 64v384c0 17.7 14.3 32 32 32h384c17.7 0 32-14.3 32-32V64c0-17.7-14.3-32-32-32zM135.4 416H69V202.2h66.4V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.2-56.7-34.5-56.7-34.6 0-39.9 27-39.9 55V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.3 0 79.7 44.3 79.7 101.9V416z"/></svg>
+                    </a>
+                    <a href="#" title="X (Twitter)" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="24" height="24" fill="currentColor"><!--!Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.4L151.5 88.1H111.1L364.4 421.8z"/></svg>
+                    </a>
+                    <a href="#" title="Facebook" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="24" height="24" fill="currentColor"><!--!Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.42 19.12-40.42 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 INNOVASOFT - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    </div> <!-- Cierre de .page-wrapper -->
+   <script src="acciones.js"></script>
+
+</body>
+</html>
